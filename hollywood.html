@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>🌍 Hollywood Movies</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function searchMovies() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let movies = document.getElementsByClassName("movie-card");
+    for(let i=0;i<movies.length;i++){
+        let title = movies[i].innerText.toLowerCase();
+        movies[i].style.display = title.includes(input) ? "block" : "none";
+    }
+}
+</script>
+</head>
+<body>
+
+<header>
+<h1>🌍 Hollywood Movies</h1>
+<input id="search" onkeyup="searchMovies()" placeholder="Search Movies...">
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="tollywood.html">Tollywood</a>
+<a href="bollywood.html">Bollywood</a>
+<a href="kollywood.html">Kollywood</a>
+</nav>
+
+<div class="movies">
+
+<!-- Movie 1 -->
+<div class="movie-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg">
+<h3>Interstellar</h3>
+<p>⭐ 9.0 | Rent: $3.99</p>
+<video controls>
+<source src="movies/interstellar.mp4" type="video/mp4">
+</video>
+<a href="movies/interstellar.mp4" download><button>Download</button></a>
+</div>
+
+<!-- Movie 2 -->
+<div class="movie-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg">
+<h3>Avatar</h3>
+<p>⭐ 8.9 | Rent: $3.49</p>
+<video controls>
+<source src="movies/avatar.mp4" type="video/mp4">
+</video>
+<a href="movies/avatar.mp4" download><button>Download</button></a>
+</div>
+
+<!-- Movie 3 -->
+<div class="movie-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/7/7f/Inception_ver3.jpg">
+<h3>Inception</h3>
+<p>⭐ 9.1 | Rent: $3.99</p>
+<video controls>
+<source src="movies/inception.mp4" type="video/mp4">
+</video>
+<a href="movies/inception.mp4" download><button>Download</button></a>
+</div>
+
+<!-- Movie 4 -->
+<div class="movie-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/8/84/The_Dark_Knight_%282008_film%29.jpg">
+<h3>The Dark Knight</h3>
+<p>⭐ 9.0 | Rent: $3.99</p>
+<video controls>
+<source src="movies/dark_knight.mp4" type="video/mp4">
+</video>
+<a href="movies/dark_knight.mp4" download><button>Download</button></a>
+</div>
+
+<!-- Movie 5 -->
+<div class="movie-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/f/f9/Avengers_Endgame_poster.jpg">
+<h3>Avengers: Endgame</h3>
+<p>⭐ 8.8 | Rent: $3.99</p>
+<video controls>
+<source src="movies/avengers_endgame.mp4" type="video/mp4">
+</video>
+<a href="movies/avengers_endgame.mp4" download><button>Download</button></a>
+</div>
+
+</div>
+</body>
+</html>

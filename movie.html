@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Watch Movie</title>
+
+<style>
+
+body{
+background:black;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:30px;
+}
+
+video{
+width:80%;
+max-width:900px;
+}
+
+a{
+color:red;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 id="title"></h1>
+
+<video id="player" controls></video>
+
+<br><br>
+
+<a href="index.html">⬅ Back to Movies</a>
+
+<script>
+
+const params=new URLSearchParams(window.location.search);
+
+const video=params.get("video");
+const title=params.get("title");
+
+document.getElementById("player").src=video;
+document.getElementById("title").innerText=title;
+
+</script>
+
+</body>
+</html>

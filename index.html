@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMax | Stream Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="login-section" class="full-screen">
+        <div class="login-box">
+            <h1>🎬 CineMax</h1>
+            <p>Your global cinema at home.</p>
+            <form id="login-form">
+                <input type="text" id="username" placeholder="Enter Username" required>
+                <input type="password" id="password" placeholder="Enter Password" required>
+                <button type="submit" class="btn-main">Sign In</button>
+            </form>
+            <span class="note">Enter any details to login</span>
+        </div>
+    </section>
+
+    <section id="language-hub" class="full-screen hidden">
+        <div class="hub-content">
+            <h2>Who's Watching?</h2>
+            <p>Select your preferred movie industry</p>
+            <div class="lang-grid">
+                <div class="lang-card" onclick="selectLanguage('hollywood', 'Hollywood')">
+                    <div class="icon">🌍</div>
+                    <h3>English</h3>
+                </div>
+                <div class="lang-card" onclick="selectLanguage('bollywood', 'Bollywood')">
+                    <div class="icon">🎥</div>
+                    <h3>Hindi</h3>
+                </div>
+                <div class="lang-card" onclick="selectLanguage('tollywood', 'Tollywood')">
+                    <div class="icon">🔥</div>
+                    <h3>Telugu</h3>
+                </div>
+                <div class="lang-card" onclick="selectLanguage('kollywood', 'Kollywood')">
+                    <div class="icon">🎬</div>
+                    <h3>Tamil</h3>
+                </div>
+            </div>
+            <button class="btn-text" onclick="selectLanguage('all', 'Global')">Browse All Languages</button>
+        </div>
+    </section>
+
+    <section id="app-section" class="hidden">
+        <header>
+            <div class="logo">CineMax</div>
+            <div class="search-box">
+                <input type="text" id="search-bar" placeholder="Search movies...">
+            </div>
+            <nav id="nav-filters">
+                <button class="nav-btn active" data-category="all">All</button>
+                <button class="nav-btn" data-category="hollywood">Hollywood</button>
+                <button class="nav-btn" data-category="bollywood">Bollywood</button>
+                <button class="nav-btn" data-category="tollywood">Tollywood</button>
+                <button class="nav-btn" data-category="kollywood">Kollywood</button>
+                <button id="logout-btn" class="nav-btn logout">Logout</button>
+            </nav>
+        </header>
+
+        <main>
+            <div class="welcome-banner">
+                <h2 id="welcome-text">Welcome back!</h2>
+            </div>
+            <h2 id="category-title">All Movies</h2>
+            <div id="movies-grid" class="movies-grid">
+                </div>
+        </main>
+    </section>
+
+    <div id="video-modal" class="modal hidden">
+        <div class="modal-content">
+            <button id="close-modal" class="close-btn">✖</button>
+            <h3 id="modal-title">Play Video</h3>
+            <div id="player-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

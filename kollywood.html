@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>🎬 Kollywood Movies</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+// Search function
+function searchMovies() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let movies = document.getElementsByClassName("movie-card");
+    for (let i = 0; i < movies.length; i++) {
+        let title = movies[i].innerText.toLowerCase();
+        movies[i].style.display = title.includes(input) ? "block" : "none";
+    }
+}
+
+// Play movie function
+function playMovie(url) {
+    let player = document.getElementById("videoPlayer");
+    player.src = url;
+    document.getElementById("playerContainer").style.display = "block";
+    player.scrollIntoView({behavior: "smooth"});
+}
+</script>
+
+</head>
+<body>
+
+<header>
+<h1>🎬 Kollywood Movies</h1>
+<input id="search" onkeyup="searchMovies()" placeholder="Search Movies..." style="padding:10px; width:90%; max-width:400px; margin:20px auto; display:block;">
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="tollywood.html">Tollywood</a>
+<a href="bollywood.html">Bollywood</a>
+<a href="hollywood.html">Hollywood</a>
+</nav>
+
+<!-- Video Player -->
+<div id="playerContainer" style="display:none; padding:20px; text-align:center;">
+<video id="videoPlayer" width="80%" controls>
+<source src="" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
+
+<div class="movies">
+
+<!-- Movie 1 -->
+<div class="movie-card">
+<img src="https://m.media-amazon.com/images/I/81C1mT9y8zL._AC_SL1500_.jpg" alt="Leo Poster">
+<h3>Leo</h3>
+<p>⭐ 8.9 | Rent: $3.49</p>
+<button onclick="playMovie('https://archive.org/download/sample-mp4-file/mp4_512kb.mp4')">Watch</button>
+<a href="https://archive.org/download/sample-mp4-file/mp4_512kb.mp4" download><button>Download</button></a>
+</div>
+
+<!-- Movie 2 -->
+<div class="movie-card">
+<img src="https://m.media-amazon.com/images/I/81sRlAxOjeL._AC_SY679_.jpg" alt="Vikram Poster">
+<h3>Vikram</h3>
+<p>⭐ 9.1 | Rent: $3.99</p>
+<button onclick="playMovie('https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4')">Watch</button>
+<a href="https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4" download><button>Download</button></a>
+</div>
+
+<!-- Movie 3 -->
+<div class="movie-card">
+<img src="https://m.media-amazon.com/images/I/71cMbvX9oQL._AC_SY679_.jpg" alt="Jailer Poster">
+<h3>Jailer</h3>
+<p>⭐ 8.8 | Rent: $3.49</p>
+<button onclick="playMovie('https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4')">Watch</button>
+<a href="https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4" download><button>Download</button></a>
+</div>
+
+<!-- Movie 4 -->
+<div class="movie-card">
+<img src="https://m.media-amazon.com/images/I/81NdCkGhXIL._AC_SY679_.jpg" alt="Kabali Poster">
+<h3>Kabali</h3>
+<p>⭐ 8.6 | Rent: $2.99</p>
+<button onclick="playMovie('https://archive.org/download/Sintel/sintel-1024-surround.mp4')">Watch</button>
+<a href="https://archive.org/download/Sintel/sintel-1024-surround.mp4" download><button>Download</button></a>
+</div>
+
+<!-- Movie 5 -->
+<div class="movie-card">
+<img src="https://m.media-amazon.com/images/I/81G0s6n6vBL._AC_SY679_.jpg" alt="Bigil Poster">
+<h3>Bigil</h3>
+<p>⭐ 8.7 | Rent: $3.19</p>
+<button onclick="playMovie('https://archive.org/download/TearsOfSteel_1080p/TearsOfSteel_1080p.mp4')">Watch</button>
+<a href="https://archive.org/download/TearsOfSteel_1080p/TearsOfSteel_1080p.mp4" download><button>Download</button></a>
+</div>
+
+</div>
+
+</body>
+</html>
